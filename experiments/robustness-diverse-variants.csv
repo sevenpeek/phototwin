@@ -1,0 +1,6 @@
+variant,samples,detected,recall,average_score,average_hamming
+brightened.png,20,19,0.9500,0.9264,2.600
+center-crop-90.png,20,18,0.9000,0.8963,8.450
+compressed-q45.jpg,20,20,1.0000,0.9840,1.400
+resized-75.png,20,20,1.0000,0.9905,0.800
+rotated-90.png,20,0,0.0000,0.6158,29.850

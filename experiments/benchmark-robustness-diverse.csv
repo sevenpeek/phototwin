@@ -1,0 +1,2 @@
+images,max_distance,min_score,iterations,possible_pairs,candidate_pairs,matched_pairs,reduction_percent,exhaustive_us,bktree_us,speedup
+120,10,0.75,30,7140,183,183,97.44,95.760,62.050,1.543

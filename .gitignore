@@ -1,0 +1,14 @@
+/target/
+/output/
+/tmp/
+/tools/
+
+/.phototwin-cache.json
+/phototwin-report.html
+
+/demo-photos/
+/demo-mixed/
+/demo-quarantine/
+/demo-mixed-quarantine/
+/demo-*.html
+/demo-*.csv
